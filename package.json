@@ -1,0 +1,24 @@
+{
+  "name": "dnbinc",
+  "version": "1.0.0",
+  "description": "주식회사 디앤비아이앤씨의 Google Sites 홈을 독립형 HTML·CSS·JavaScript로 옮긴 프로젝트입니다. 배너, 그래프, 브랜드 카드 7개, 사업부 이미지, 약도, 웹폰트가 포함되어 있습니다.",
+  "main": "index.js",
+"scripts": {
+  "dev": "vite public"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jeongeun715/dnbinc.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Jeongeun715/dnbinc/issues"
+  },
+  "homepage": "https://github.com/Jeongeun715/dnbinc#readme",
+  "devDependencies": {
+    "vite": "^8.4.1"
+  }
+}
